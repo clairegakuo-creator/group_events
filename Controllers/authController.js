@@ -1,4 +1,4 @@
-import * as authService from "../services/auth.service.js";
+import * as authService from "../Services/auth.service.js";
 
 const ALLOWED_ROLES = new Set(["organiser", "attendee"]);
 
