@@ -2,6 +2,8 @@
 import pool from '../Db/db.js';
 
 // Create a new user
+import pool from "../config/db.js";
+
 export const createUser = async (full_name, email, password, role) => {
     const result = await pool.query(
         `INSERT INTO users (full_name, email, password, role)
@@ -55,4 +57,5 @@ export const updateUser = async (userId, username, fullname, email) => {
     ]);
 
     return result.rows[0];
+};
 };

@@ -6,6 +6,7 @@ import dotenv from "dotenv"
 dotenv.config()
 
 const PORT = process.env.PORT
+const PORT = process.env.PORT 
 const app = express();
 //middleware
 app.use(express.json()) //this an express inbuilt method for reading json data
@@ -32,4 +33,5 @@ const startServer = async () => {
 
 
 
+startServer()
 startServer()
